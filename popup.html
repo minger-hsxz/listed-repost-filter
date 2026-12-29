@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>X 转帖过滤</title>
+<style>
+  body { width: 290px; margin: 20px; font: 14px system-ui; color: #172634; }
+  textarea, button { box-sizing: border-box; width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #bccad5; }
+  button { margin-top: 10px; background: #1074bc; color: white; font-weight: bold; }
+  p { line-height: 1.6; }
+  #msg { color: #166c65; }
+</style>
+<h2>X 转帖过滤</h2>
+<label><input type="checkbox" id="enabled"> 启用首页过滤</label>
+<p>填写转发者的 @用户名，每行一个。保留原创和引用帖。</p>
+<textarea id="names" rows="8" placeholder="@example" spellcheck="false"></textarea>
+<button type="button" disabled>保存设置</button>
+<p id="msg" role="status"></p>
+<script src="popup.js"></script>
+</html>

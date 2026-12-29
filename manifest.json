@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "X 转帖过滤",
+  "version": "1.0.0",
+  "description": "在 X 首页隐藏指定账号的转帖，保留原创和引用帖。设置只保存在本机。",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["filter.js"]
+    }
+  ]
+}
